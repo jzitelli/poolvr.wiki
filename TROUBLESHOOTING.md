@@ -2,6 +2,8 @@
 
 - run in fullscreen mode (click the dashed box icon in the lower right-hand corner), this seems to improve FPS significantly for me in Firefox, even on high-end computers
 
+- turn off antialiasing - this is done automatically for mobile devices but it can be triggered manually via the URI argument `antialias=false`
+
 ## Mobile devices:
 
 TODO
